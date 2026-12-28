@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Design preview: remove the disallow rule when the real clinic is ready for launch.
